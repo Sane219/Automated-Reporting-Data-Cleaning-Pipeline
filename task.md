@@ -1,0 +1,22 @@
+# Tasks
+
+- [x] Project Setup & Configuration <!-- id: 0 -->
+    - [x] Create directory structure (`raw/`, `clean/`, `reports/`, `charts/`, `src/`, `tests/`, `.github/workflows/`) <!-- id: 1 -->
+    - [x] Create `requirements.txt` <!-- id: 2 -->
+    - [x] Create `config.yaml` <!-- id: 3 -->
+    - [x] Create `.github/workflows/test.yml` <!-- id: 4 -->
+- [x] Data Generation (`src/generate_data.py`) <!-- id: 5 -->
+    - [x] Implement deterministic data generation with `np.random.seed(42)` <!-- id: 6 -->
+    - [x] Ensure anomalies are present (missing categories, inconsistent channels, wrong dates, duplicates) <!-- id: 7 -->
+- [x] Pipeline Development (`src/pipeline.py`) <!-- id: 8 -->
+    - [x] Implement CLI with `argparse` and logging setup <!-- id: 9 -->
+    - [x] Implement `load_data` <!-- id: 10 -->
+    - [x] Implement `clean_data` (Channel mapping, Date parsing, Abs amounts, Deduplication) <!-- id: 11 -->
+    - [x] Implement `transform_data` (Weekly summary, KPIs, Channel breakdown) <!-- id: 12 -->
+    - [x] Implement `export_data` (Timestamped CSV, JSON KPIs, Charts with high DPI) <!-- id: 13 -->
+    - [x] Implement `automation_and_logging` <!-- id: 14 -->
+- [x] Verification & Demo <!-- id: 15 -->
+    - [x] Create `tests/verify.py` (or `test_pipeline.py` for pytest) <!-- id: 16 -->
+    - [x] Create `run_demo.sh` <!-- id: 17 -->
+    - [x] Create `README.md` and `demo.md` <!-- id: 18 -->
+    - [x] Run full verification and generate demo artifacts <!-- id: 19 -->

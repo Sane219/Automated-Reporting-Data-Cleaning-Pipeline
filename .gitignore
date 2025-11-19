@@ -1,0 +1,21 @@
+# Generated Data
+raw/
+clean/
+reports/
+charts/
+pipeline.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.pytest_cache/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Agent Artifacts
+*.metadata.json
+*.resolved
+*.resolved.*

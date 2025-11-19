@@ -1,0 +1,20 @@
+paths:
+  raw_dir: "raw/"
+  clean_dir: "clean/"
+  reports_dir: "reports/"
+  charts_dir: "charts/"
+
+channel_mapping:
+  online: "Online"
+  ONL: "Online"
+  offline: "Offline"
+  POS: "POS"
+
+date_format:
+  dayfirst: False
+
+outlier_thresholds:
+  amount_z_score: 3
+
+defaults:
+  missing_category: "Undefined"
